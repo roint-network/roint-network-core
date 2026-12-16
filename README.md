@@ -50,7 +50,8 @@ send it as `X-API-Key`. Per minute / per day: anonymous 30 / 1 000, free 300 / 5
 ## Next (see the handbook's roadmap)
 
 SDKs: Python [`roint-sdk-python`](https://github.com/roint-network/roint-sdk-python)
-(`pip install roint`) and TypeScript [`roint-sdk`](https://github.com/roint-network/roint-sdk).
+([`pip install roint`](https://pypi.org/project/roint/)) and TypeScript [`roint-sdk`](https://github.com/roint-network/roint-sdk)
+([`npm install @roint/sdk`](https://www.npmjs.com/package/@roint/sdk)).
 Next here: the standalone gateway service and AI training workers.
 
 Licence: Apache-2.0. Data served by the API: CC BY 4.0.
