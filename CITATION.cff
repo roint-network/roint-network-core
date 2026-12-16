@@ -1,0 +1,19 @@
+# How to cite this repository. GitHub shows it as "Cite this repository".
+cff-version: 1.2.0
+message: If you use this work, please cite it as below.
+title: "ROInt Open API specification"
+type: software
+authors:
+  - name: "ROInt.network contributors"
+    website: "https://roint.network"
+abstract: "The OpenAPI 3.1 specification of the ROInt Open API: free, open access to ROInt electronic-nose sensor data, on-chain proofs, datasets, and AI modules."
+repository-code: "https://github.com/roint-network/roint-network-core"
+url: "https://roint.network"
+license: Apache-2.0
+keywords:
+  - "machine olfaction"
+  - "OpenAPI"
+  - "open data"
+  - "API"
+version: "1.3.1"
+date-released: 2026-12-15
